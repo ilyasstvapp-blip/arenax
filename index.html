@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arena X — IPTV Streaming</title>
+  <meta name="description" content="Arena X is a premium IPTV streaming application for Android TV, Google TV, and mobile devices." />
+  <meta name="theme-color" content="#6d28d9" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%236d28d9'/><text x='16' y='23' text-anchor='middle' fill='white' font-size='18' font-weight='800' font-family='system-ui'>A</text></svg>" />
+  <link rel="apple-touch-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%236d28d9'/><text x='16' y='23' text-anchor='middle' fill='white' font-size='18' font-weight='800' font-family='system-ui'>A</text></svg>" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <nav>
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#" class="logo">
+          <span class="logo-icon">A</span>
+          <span id="navLogo">Arena X</span>
+        </a>
+
+        <div class="nav-links">
+          <a href="#about" class="nav-text" id="navAbout">من نحن</a>
+          <a href="#privacy" class="nav-text" id="navPrivacy">سياسة الخصوصية</a>
+          <a href="#download" class="btn-download-nav">
+            <i data-feather="download" style="width:14px;height:14px;"></i>
+            <span id="navDownloadBtn">تحميل</span>
+          </a>
+
+          <div class="nav-controls">
+            <div class="lang-select">
+              <button class="lang-btn" id="langBtn" title="Language">
+                <span id="langBtnText">AR</span>
+              </button>
+              <div class="lang-dropdown" id="langDropdown">
+                <button class="lang-option" data-lang="ar">
+                  <span class="flag">🇸🇦</span> العربية
+                </button>
+                <button class="lang-option" data-lang="en">
+                  <span class="flag">🇬🇧</span> English
+                </button>
+                <button class="lang-option" data-lang="fr">
+                  <span class="flag">🇫🇷</span> Français
+                </button>
+              </div>
+            </div>
+
+            <button class="theme-toggle" id="themeToggle" title="Toggle theme">
+              <span id="themeIcon">☀️</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span></span>
+            <span id="heroBadge">الإصدار V1.0</span>
+          </div>
+          <h1>
+            <span class="gradient" id="heroTitle">Arena X</span><br />
+            <span id="heroSubtitle">IPTV Streaming</span>
+          </h1>
+          <p id="heroDesc">تطبيق بث IPTV لأجهزة Android TV والهواتف. أداء عالٍ، أمان متقدم، وتجربة مشاهدة سلسة.</p>
+          <div class="hero-actions">
+            <a href="#download" class="btn btn-primary">
+              <i data-feather="download"></i>
+              <span id="heroDownloadBtn">تحميل التطبيق</span>
+            </a>
+            <a href="#about" class="btn btn-secondary">
+              <i data-feather="chevron-down"></i>
+              <span id="heroFeaturesBtn">المميزات</span>
+            </a>
+          </div>
+        </div>
+        <div class="hero-mockup">
+          <div class="mockup-frame">
+            <img src="https://f.top4top.io/p_3859l4cho1.jpg" alt="Arena X" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATS HERO ============ -->
+  <section id="statHero" style="padding-top:0;">
+    <div class="container">
+      <div class="stats-hero-grid">
+        <div class="stat-hero-card">
+          <div class="stat-hero-icon" style="background:rgba(109,40,217,0.1);color:var(--accent);">
+            <i data-feather="users"></i>
+          </div>
+          <div class="stat-hero-number" data-target="12500" data-suffix="+">0</div>
+          <div class="stat-hero-label" id="statUsersLabel">مستخدم نشط</div>
+        </div>
+        <div class="stat-hero-card">
+          <div class="stat-hero-icon" style="background:rgba(8,145,178,0.1);color:var(--cyan);">
+            <i data-feather="tv"></i>
+          </div>
+          <div class="stat-hero-number" data-target="10850" data-suffix="+">0</div>
+          <div class="stat-hero-label" id="statChannelsLabel">قناة مباشرة</div>
+        </div>
+        <div class="stat-hero-card">
+          <div class="stat-hero-icon" style="background:rgba(5,150,105,0.1);color:var(--green);">
+            <i data-feather="server"></i>
+          </div>
+          <div class="stat-hero-number" data-target="24" data-suffix="">0</div>
+          <div class="stat-hero-label" id="statServersLabel">سيرفر</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIVIDER ============ -->
+  <div class="container"><div class="divider"></div></div>
+
+  <!-- ============ STATS BAR ============ -->
+  <section>
+    <div class="container">
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">39 MB</div>
+          <div class="stat-label" id="statSize">حجم التطبيق</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">10+</div>
+          <div class="stat-label" id="statAndroid">Android الإصدار</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">16</div>
+          <div class="stat-label" id="statTarget">Target SDK</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIVIDER ============ -->
+  <div class="container"><div class="divider"></div></div>
+
+  <!-- ============ FEATURES ============ -->
+  <section id="about">
+    <div class="container">
+      <div class="section-label">
+        <i data-feather="zap" style="width:12px;height:12px;"></i>
+        <span id="featuresLabel">المميزات</span>
+      </div>
+      <h2 class="section-title" id="featuresTitle">لماذا Arena X؟</h2>
+      <p class="section-desc" id="featuresDesc">مزيج من الأداء العالي، الأمان المتقدم، والتصميم الأنيق</p>
+
+      <div class="features-grid" style="margin-top:24px;">
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(109,40,217,0.1);color:var(--accent);">
+            <i data-feather="monitor"></i>
+          </div>
+          <h3>بث مباشر</h3>
+          <p>مئات قنوات IPTV بتقنية HLS و DASH مع Media3 ExoPlayer</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(8,145,178,0.1);color:var(--cyan);">
+            <i data-feather="play-circle"></i>
+          </div>
+          <h3>HLS / DASH</h3>
+          <p>يدعم HLS و DASH و MPEG-TS مع Media3 ExoPlayer للأداء العالي</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(5,150,105,0.1);color:var(--green);">
+            <i data-feather="shield"></i>
+          </div>
+          <h3>أمان متقدم</h3>
+          <p>Google Play Integrity، كشف التلاعب، حماية VPN، تسجيل آمن</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(217,119,6,0.1);color:var(--orange);">
+            <i data-feather="refresh-cw"></i>
+          </div>
+          <h3>تحديثات ديناميكية</h3>
+          <p>قنوات محدثة من السيرفر تلقائياً بدون إعدادات يدوية</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(220,38,38,0.1);color:var(--red);">
+            <i data-feather="moon"></i>
+          </div>
+          <h3>ثيمات مزدوجة</h3>
+          <p>وضع داكن وفاتح مع تصميم أنيق يناسب جميع الأذواق</p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon" style="background:rgba(37,99,235,0.1);color:var(--blue);">
+            <i data-feather="calendar"></i>
+          </div>
+          <h3>EPG مدمج</h3>
+          <p>دليل إلكتروني للقنوات مع جدول البث المباشر والتذكيرات</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIVIDER ============ -->
+  <div class="container"><div class="divider"></div></div>
+
+  <!-- ============ PRIVACY ============ -->
+  <section id="privacy">
+    <div class="container">
+      <div class="section-label">
+        <i data-feather="lock" style="width:12px;height:12px;"></i>
+        <span id="privacyLabel">الخصوصية</span>
+      </div>
+      <h2 class="section-title" id="privacyTitle">سياسة الخصوصية</h2>
+
+      <div style="margin-top:12px;">
+        <p class="privacy-text" id="privacyIntro">
+          <strong>Arena X</strong> تحترم خصوصية مستخدميها. لا نقوم بجمع أي معلومات شخصية دون موافقتك الصريحة.
+        </p>
+
+        <div class="privacy-grid">
+          <div class="privacy-box">
+            <h4 id="privacyCollectTitle">المعلومات التي نجمعها</h4>
+            <ul id="privacyCollect">
+              <li>معرف الجهاز لتسجيل الدخول الآمن</li>
+              <li>إعدادات التطبيق المفضلة لديك</li>
+              <li>بيانات الأداء لتحسين التجربة</li>
+            </ul>
+          </div>
+          <div class="privacy-box">
+            <h4 id="privacyUseTitle">كيف نستخدم المعلومات</h4>
+            <ul id="privacyUse">
+              <li>تحسين أداء التطبيق واستقراره</li>
+              <li>تخصيص تجربة المشاهدة</li>
+              <li>تفعيل المزامنة السحابية عبر الأجهزة</li>
+            </ul>
+          </div>
+        </div>
+
+        <p class="privacy-text" id="privacySecurity">
+          <strong>الأمان:</strong> نستخدم Google Play Integrity وحماية متقدمة لضمان أمان بياناتك. لا نشارك معلوماتك مع أطراف ثالثة.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ DIVIDER ============ -->
+  <div class="container"><div class="divider"></div></div>
+
+  <!-- ============ DOWNLOAD ============ -->
+  <section id="download">
+    <div class="container">
+      <div class="section-label">
+        <i data-feather="download" style="width:12px;height:12px;"></i>
+        <span id="downloadLabel">التحميل</span>
+      </div>
+      <h2 class="section-title" id="downloadTitle">مركز التحميل</h2>
+      <p class="section-desc" id="downloadDesc">حمّل التطبيق الآن وابدأ تجربة مشاهدة استثنائية</p>
+
+      <div class="download-grid" style="margin-top:24px;">
+        <div class="download-card">
+          <div class="download-card-header">
+            <div>
+              <h3 id="downloadCardTitle">Arena X V1.0</h3>
+              <span class="sub" id="downloadCardSub">Android 10+ / API 29 — Target 36</span>
+            </div>
+            <span class="download-badge" style="background:rgba(8,145,178,0.1);color:var(--cyan);">arm64-v8a</span>
+          </div>
+
+          <div class="download-info">
+            <div class="download-info-row">
+              <span class="label" id="downloadSize">الحجم</span>
+              <span class="value" id="downloadSizeVal">~39 MB</span>
+            </div>
+            <div class="download-info-row">
+              <span class="label" id="downloadVersion">الإصدار</span>
+              <span class="value" id="downloadVersionVal">V1.0.0</span>
+            </div>
+            <div class="download-info-row">
+              <span class="label" id="downloadUpdated">آخر تحديث</span>
+              <span class="value" id="downloadUpdatedVal">2026</span>
+            </div>
+            <div class="download-info-row">
+              <span class="label" id="downloadArch">المعماري</span>
+              <span class="value" id="downloadArchVal">Universal</span>
+            </div>
+          </div>
+
+          <a href="https://www.mediafire.com/file/9ngp4hulkrd7un2/Arena_X_V1.0.apk/file" target="_blank" rel="noopener" class="btn btn-primary btn-block">
+            <i data-feather="download"></i>
+            <span id="downloadBtn">تحميل من MediaFire</span>
+          </a>
+        </div>
+
+        <div class="download-card" style="border-color:rgba(217,119,6,0.2);">
+          <div class="download-card-header">
+            <div>
+              <h3 style="background:linear-gradient(135deg,#d97706,#dc2626);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;" id="codeCardTitle">كود التحميل</h3>
+              <span class="sub" id="codeCardSub">انسخ الكود واستخدمه داخل التطبيق</span>
+            </div>
+            <span class="download-badge" style="background:rgba(217,119,6,0.1);color:var(--orange);">Downloader</span>
+          </div>
+
+          <div class="code-box" id="codeDisplay" dir="ltr">6 5 0 1 7 5 4</div>
+
+          <div style="margin-top:12px;">
+            <button class="btn btn-orange btn-block" id="copyBtn">
+              <i data-feather="copy"></i>
+              <span id="codeCopyBtn">نسخ الكود</span>
+            </button>
+            <div id="copyMsg" class="copy-msg hidden"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="telegram-wrap">
+        <div class="telegram-card">
+          <div class="telegram-text">
+            <h3 id="telegramTitle">تواصل معنا</h3>
+            <p id="telegramDesc">للدعم والمساعدة عبر تيليجرام</p>
+          </div>
+          <a href="https://t.me/Arena_x_support" target="_blank" rel="noopener" class="btn btn-blue">
+            <i data-feather="send"></i>
+            <span id="telegramBtn">@Arena_x_support</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <p id="footerCopyright">&copy; 2026 Arena X. جميع الحقوق محفوظة.</p>
+        <div class="footer-links">
+          <a href="#about" id="footerAbout">من نحن</a>
+          <a href="#privacy" id="footerPrivacy">سياسة الخصوصية</a>
+          <a href="#download" id="footerDownload">التحميل</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+  <script>
+    feather.replace({ width: 16, height: 16, 'stroke-width': 1.8 });
+  </script>
+  <script src="js/app.js"></script>
+</body>
+</html>

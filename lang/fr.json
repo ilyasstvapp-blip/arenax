@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "logo": "Arena X",
+    "about": "À propos",
+    "privacy": "Confidentialité",
+    "download": "Télécharger"
+  },
+  "hero": {
+    "badge": "Version V1.0",
+    "title": "Arena X",
+    "subtitle": "Streaming IPTV",
+    "desc": "Une application de streaming IPTV premium pour Android TV, Google TV et mobiles. Haute performance, sécurité avancée et expérience de visionnage fluide.",
+    "downloadBtn": "Télécharger",
+    "featuresBtn": "Fonctionnalités"
+  },
+  "stats": {
+    "size": "Taille",
+    "android": "Version Android",
+    "target": "SDK cible"
+  },
+  "features": {
+    "label": "Fonctionnalités",
+    "title": "Pourquoi Arena X ?",
+    "desc": "Un mélange de haute performance, de sécurité avancée et de design élégant",
+    "items": [
+      { "title": "Streaming en direct", "desc": "Des centaines de chaînes IPTV avec les technologies HLS et DASH via Media3 ExoPlayer" },
+      { "title": "HLS / DASH", "desc": "Prend en charge HLS, DASH et MPEG-TS avec Media3 ExoPlayer pour des performances élevées" },
+      { "title": "Sécurité avancée", "desc": "Google Play Integrity, détection de falsification, protection VPN, enregistrement sécurisé" },
+      { "title": "Mises à jour dynamiques", "desc": "Chaînes mises à jour depuis le serveur automatiquement, sans configuration manuelle" },
+      { "title": "Thèmes doubles", "desc": "Mode sombre et clair avec un design élégant adapté à tous les goûts" },
+      { "title": "Guide EPG intégré", "desc": "Guide électronique des programmes avec horaire de diffusion en direct et rappels" }
+    ]
+  },
+  "privacy": {
+    "label": "Confidentialité",
+    "title": "Politique de confidentialité",
+    "intro": "Arena X respecte votre vie privée. Nous ne collectons aucune information personnelle sans votre consentement explicite.",
+    "collectTitle": "Informations collectées",
+    "collectItems": [
+      "Identifiant de l'appareil pour une connexion sécurisée",
+      "Vos préférences d'application",
+      "Données de performance pour améliorer l'expérience"
+    ],
+    "useTitle": "Utilisation des informations",
+    "useItems": [
+      "Améliorer les performances et la stabilité",
+      "Personnaliser votre expérience de visionnage",
+      "Activer la synchronisation cloud entre appareils"
+    ],
+    "security": "Sécurité : Nous utilisons Google Play Integrity et une protection avancée pour garantir la sécurité de vos données. Nous ne partageons pas vos informations avec des tiers."
+  },
+  "download": {
+    "label": "Téléchargement",
+    "title": "Centre de téléchargement",
+    "desc": "Téléchargez l'application maintenant et commencez une expérience de visionnage exceptionnelle",
+    "card": {
+      "title": "Arena X V1.0",
+      "subtitle": "Android 10+ / API 29 — Target 36",
+      "size": "Taille",
+      "sizeVal": "~39 Mo",
+      "version": "Version",
+      "versionVal": "V1.0.0",
+      "updated": "Mis à jour",
+      "updatedVal": "2026",
+      "arch": "Architecture",
+      "archVal": "Universelle",
+      "btn": "Télécharger via MediaFire"
+    },
+    "codeCard": {
+      "title": "Code de téléchargement",
+      "subtitle": "Copiez le code et utilisez-le dans l'application",
+      "copyBtn": "Copier le code",
+      "copied": "Code copié avec succès",
+      "failed": "Échec de la copie"
+    }
+  },
+  "telegram": {
+    "title": "Contactez-nous",
+    "desc": "Pour obtenir de l'aide via Telegram",
+    "btn": "@Arena_x_support"
+  },
+  "footer": {
+    "copyright": "© 2026 Arena X. Tous droits réservés.",
+    "about": "À propos",
+    "privacy": "Confidentialité",
+    "download": "Téléchargement"
+  },
+  "statHero": {
+    "users": "Utilisateurs actifs",
+    "channels": "Chaînes en direct",
+    "servers": "Serveurs"
+  },
+  "theme": {
+    "light": "Mode clair",
+    "dark": "Mode sombre"
+  },
+  "language": "Langue"
+}
